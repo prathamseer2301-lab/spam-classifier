@@ -21,5 +21,4 @@ UCI SMS Spam Collection — 5,572 real SMS messages labelled as spam or ham.
 ## How to run
 streamlit run app.py
 
-## Portfolio
-Built as part of COS6031 Applied AI Professional module.
+
